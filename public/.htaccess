@@ -1,0 +1,14 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteRule (^|/)\.(?!well-known/) - [F]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
+
+<IfModule mod_headers.c>
+	Header set Content-Type "text/plain" "expr=-z %{CONTENT_TYPE}"
+	Header set X-Content-Type-Options "nosniff"
+</IfModule>

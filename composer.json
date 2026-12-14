@@ -1,0 +1,24 @@
+{
+	"name": "mourique/midlife-happiness",
+	"description": "Midlife Happiness website",
+	"type": "project",
+	"license": "proprietary",
+	"require": {
+		"getkirby/cms": "^6.0"
+	},
+	"config": {
+		"allow-plugins": {
+			"getkirby/composer-installer": true
+		},
+		"optimize-autoloader": true
+	},
+	"extra": {
+		"kirby-cms-path": false
+	},
+	"scripts": {
+		"start": [
+			"Composer\\Config::disableProcessTimeout",
+			"@php -S localhost:8000 -t public vendor/getkirby/cms/router.php"
+		]
+	}
+}

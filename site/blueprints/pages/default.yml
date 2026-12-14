@@ -1,0 +1,18 @@
+title: Standardseite
+
+columns:
+  main:
+    width: 3/4
+    fields:
+      content_sections:
+        extends: fields/content-sections
+
+  sidebar:
+    width: 1/4
+    sections:
+      pages:
+        type: pages
+        label: Unterseiten
+      files:
+        type: files
+        label: Dateien

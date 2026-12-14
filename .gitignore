@@ -1,0 +1,17 @@
+/.env
+/.DS_Store
+/vendor/
+
+/public/media/*
+!/public/media/.gitkeep
+
+/data/runtime/*/*
+!/data/runtime/*/.gitkeep
+/data/storage/.license
+/data/storage/accounts/*
+!/data/storage/accounts/.gitkeep
+/data/storage/content/*
+!/data/storage/content/home/
+!/data/storage/content/error/
+/data/storage/content/*/*
+!/data/storage/content/*/.gitkeep
