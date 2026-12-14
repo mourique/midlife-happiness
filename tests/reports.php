@@ -51,6 +51,10 @@ $one = $page->url();
 $two = $kirby->page('berichte/zwei')->url();
 $three = $kirby->page('berichte/drei')->url();
 $sea = $kirby->page('reisen/meer')->url();
+$collection = $kirby->page('reisen')->render();
+preg_match_all('~<span class="report-count">([^<]+)</span>~', $collection, $badges);
+assert($badges[1] === ['2 Berichte', '1 Bericht']);
+
 assert($links('berichte') === [$one, $two, $three]);
 assert($links('reisen/meer') === [$one, $two]);
 assert($links('berichte/eins') === [$sea, $two]);

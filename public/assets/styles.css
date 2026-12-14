@@ -77,8 +77,7 @@ main {
 	margin-top: var(--gap);
 }
 
-.adventure-filters,
-.adventure-filters > div,
+.adventure-filters form > div,
 .newsletter form,
 .button-group {
 	display: flex;
@@ -87,19 +86,16 @@ main {
 	align-items: center;
 }
 
-.adventure-filters,
 .newsletter form {
 	align-items: end;
 }
 
-.adventure-filters {
-	border-block: 1px solid;
-	padding-block: 1rem;
+.newsletter label {
+	flex: 1 1 13rem;
 }
 
 .adventure-filters label,
 .newsletter label {
-	flex: 1 1 13rem;
 	min-width: 0;
 	font-weight: 600;
 }
@@ -185,18 +181,50 @@ main {
 	border: 1px solid;
 }
 
+.adventure-collection,
 .adventures {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
 	gap: var(--gap);
+	align-items: start;
 }
 
-.adventures article > * + * {
+.adventure-collection {
+	grid-template-columns: 15rem 1fr;
+}
+
+.filter-toggle {
+	display: none;
+}
+
+.adventure-filters,
+.adventure-filters form {
+	display: grid;
+	gap: 1rem;
+}
+
+.adventures article + article {
+	border-top: 1px solid;
+	padding-top: var(--gap);
+}
+
+.report-count {
+	display: inline-block;
+	vertical-align: middle;
+	padding: 0.2rem 0.4rem;
+	background: #000;
+	color: #fff;
+	font-size: 0.8125rem;
+	white-space: nowrap;
+}
+
+.adventures p {
 	margin-top: 1rem;
 }
 
 .adventures img {
-	width: 100%;
+	float: right;
+	width: calc(50% - 0.5rem);
+	margin: 0 0 0.5rem 1rem;
 	aspect-ratio: 3 / 2;
 	object-fit: cover;
 }
@@ -212,6 +240,28 @@ main {
 }
 
 @media (width < 760px) {
+	.filter-toggle[aria-expanded] {
+		display: block;
+		justify-self: start;
+	}
+
+	.filter-toggle[aria-expanded="false"] ~ form {
+		display: none;
+	}
+
+	.filter-toggle::after {
+		content: " +" / "";
+	}
+
+	.filter-toggle[aria-expanded="true"]::after {
+		content: " −" / "";
+	}
+
+	.adventures img {
+		width: min(30%, 8rem);
+	}
+
+	.adventure-collection,
 	.events li {
 		grid-template-columns: 1fr;
 	}

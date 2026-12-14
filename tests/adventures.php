@@ -34,7 +34,9 @@ $overview = function (array $query) use ($root) {
 	return $kirby->page('reisen')->render();
 };
 
-assert(substr_count($overview([]), '<article>') === 2);
+$html = $overview([]);
+assert(substr_count($html, '<article>') === 2);
+assert(!str_contains($html, 'report-count'));
 $html = $overview(['duration' => 'short', 'budget' => 'free']);
 assert(str_contains($html, '>Meer</a>') && !str_contains($html, '>Berg</a>'));
 assert(str_contains($html, 'value="free" selected'));
