@@ -11,8 +11,6 @@ body {
 	flex-direction: column;
 	gap: 3px;
 	padding: 3px;
-	border: solid #000;
-	border-width: 1px 2px 2px 1px;
 	background: #fff;
 	color: #000;
 	font: 1rem/1.5 system-ui, sans-serif;
@@ -66,19 +64,13 @@ nav a:is(:hover, :focus-visible) {
 	color: #fff;
 }
 
-main,
 .status-bar {
 	border: 1px solid;
-}
-
-.status-bar {
 	padding: 0.125rem 0.5rem;
 }
 
 main {
 	flex: 1;
-	border-width: 2px 1px 1px 2px;
-	padding: var(--gap);
 }
 
 .document > * + * {
