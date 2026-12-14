@@ -13,6 +13,7 @@ columns:
       pages:
         type: pages
         label: Unterseiten
+        create: default
       files:
         type: files
         label: Dateien

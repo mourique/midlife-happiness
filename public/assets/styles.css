@@ -85,6 +85,22 @@ main {
 	margin-top: var(--gap);
 }
 
+.adventures {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+	gap: var(--gap);
+}
+
+.adventures article > * + * {
+	margin-top: 1rem;
+}
+
+.adventures img {
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+}
+
 .row {
 	display: grid;
 	grid-template-columns: repeat(12, minmax(0, 1fr));

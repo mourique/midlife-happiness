@@ -1,0 +1,7 @@
+title: Abenteuerübersicht
+
+sections:
+  adventures:
+    type: pages
+    label: Abenteuer
+    templates: adventure
