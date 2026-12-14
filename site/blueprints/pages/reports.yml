@@ -1,6 +1,12 @@
 title: Berichtsübersicht
 
 sections:
+  intro:
+    type: fields
+    fields:
+      content_sections:
+        extends: fields/content-sections
+
   reports:
     type: pages
     label: Berichte

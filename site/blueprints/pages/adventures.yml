@@ -1,6 +1,12 @@
 title: Abenteuerübersicht
 
 sections:
+  intro:
+    type: fields
+    fields:
+      content_sections:
+        extends: fields/content-sections
+
   adventures:
     type: pages
     label: Abenteuer

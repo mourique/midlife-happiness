@@ -2,7 +2,7 @@
 $adventures = $page->children()->listed()->template('adventure');
 snippet('layout', slots: true);
 ?>
-<h1><?= $page->title()->esc() ?></h1>
+<?php snippet('page-intro') ?>
 <?php if ($adventures->isEmpty()): ?>
 	<p>Noch keine Abenteuer vorhanden.</p>
 <?php else: ?>
