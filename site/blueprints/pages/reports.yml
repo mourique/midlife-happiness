@@ -1,0 +1,7 @@
+title: Berichtsübersicht
+
+sections:
+  reports:
+    type: pages
+    label: Berichte
+    templates: report

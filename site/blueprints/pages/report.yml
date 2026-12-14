@@ -1,0 +1,25 @@
+title: Bericht
+
+columns:
+  main:
+    width: 3/4
+    fields:
+      content_sections:
+        extends: fields/content-sections
+
+  sidebar:
+    width: 1/4
+    sections:
+      relation:
+        type: fields
+        fields:
+          adventure:
+            label: Abenteuer
+            type: pages
+            query: site.children.template("adventures").children.listed.template("adventure")
+            subpages: false
+            multiple: false
+            required: true
+      files:
+        type: files
+        label: Dateien

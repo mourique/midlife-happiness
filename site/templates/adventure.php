@@ -24,4 +24,6 @@ snippet('layout', slots: true);
 	<h2>Anleitung</h2>
 	<?php snippet('sections/content-sections', ['layouts' => $instructions]) ?>
 <?php endif ?>
+
+<?php snippet('related-reports', ['adventure' => $page]) ?>
 <?php endsnippet() ?>

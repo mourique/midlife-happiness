@@ -15,6 +15,16 @@ Content is not in Git. In the Kirby Panel, create a top-level **Abenteuerübersi
 with the slug `adventures` and set its status to **Listed** to show it in the menu.
 Add **Abenteuer** pages inside it. Only listed adventures appear on the overview.
 
+## Reports
+
+Create a top-level **Berichtsübersicht** and set it to **Listed** to show it in
+the menu. Add **Bericht** pages inside it. Select one listed **Abenteuer** on
+each report. You can select the same adventure on any number of reports.
+
+Listed reports appear on the overview, on the selected adventure and on other
+reports for that adventure. Each report links back to its adventure. No manual
+links are needed on the adventure page.
+
 ## Storage
 
 For Apache, use `public/` as the document root and enable URL rewriting.
