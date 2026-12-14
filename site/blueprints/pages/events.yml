@@ -1,0 +1,26 @@
+title: Events
+
+fields:
+  content_sections:
+    extends: fields/content-sections
+
+  events:
+    label: Events
+    type: structure
+    help: Die fünf neuesten Events vor dem heutigen Tag erscheinen auf der Website.
+    sortBy: date desc
+    fields:
+      date:
+        label: Datum
+        type: date
+        required: true
+      title:
+        label: Titel
+        type: text
+        required: true
+      report:
+        label: Bericht
+        type: pages
+        query: site.children.template("reports").children.listed.template("report")
+        subpages: false
+        multiple: false

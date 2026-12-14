@@ -25,6 +25,13 @@ Listed reports appear on the overview, on the selected adventure and on other
 reports for that adventure. Each report links back to its adventure. No manual
 links are needed on the adventure page.
 
+## Events
+
+Create a top-level **Events** page with the slug `events` and set it to **Listed**.
+Add rows with a date, title and optional listed **Bericht**. The page shows the
+five most recent events before today, newest first. Events have no detail pages.
+The newsletter form is disabled and does not collect email addresses.
+
 ## Storage
 
 For Apache, use `public/` as the document root and enable URL rewriting.

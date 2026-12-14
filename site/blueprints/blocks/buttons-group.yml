@@ -1,0 +1,21 @@
+name: Buttons
+icon: play
+preview: fields
+wysiwyg: true
+fields:
+  buttons:
+    label: Buttons
+    type: structure
+    fields:
+      text:
+        label: Buttontext
+        type: text
+        required: true
+      link:
+        label: Link
+        type: link
+        required: true
+      new_window:
+        label: In neuem Fenster öffnen
+        type: toggle
+        default: false
