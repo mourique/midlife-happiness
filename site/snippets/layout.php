@@ -12,7 +12,7 @@ $menu = $site->children()->listed();
 </head>
 <body>
 	<header>
-		<a class="title-bar" href="<?= $site->url() ?>"><?= $siteTitle->esc() ?></a>
+		<a class="title-bar" href="<?= $site->url() ?>">feierabendteuer</a>
 		<?php if ($menu->isNotEmpty()): ?>
 			<nav aria-label="Hauptmenü">
 				<?php foreach ($menu as $item): ?>

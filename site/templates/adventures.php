@@ -39,7 +39,8 @@ snippet('layout', slots: true);
 			<?php foreach ($adventures as $adventure): ?>
 				<article>
 					<h2><a href="<?= $adventure->url() ?>"><?= $adventure->title()->esc() ?></a></h2>
-					<?php snippet('adventure-intro', ['adventure' => $adventure]) ?>
+					<?php snippet('adventure-cover', ['adventure' => $adventure]) ?>
+					<?php snippet('adventure-description', ['adventure' => $adventure]) ?>
 				</article>
 			<?php endforeach ?>
 		</div>
