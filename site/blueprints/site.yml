@@ -1,0 +1,9 @@
+title: Website
+
+sections:
+  pages:
+    type: pages
+    label: Seiten
+    create:
+      - default
+      - adventures

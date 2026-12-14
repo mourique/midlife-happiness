@@ -1,0 +1,50 @@
+title: Abenteuer
+
+columns:
+  main:
+    width: 3/4
+    fields:
+      short_description:
+        label: Kurzbeschreibung
+        type: text
+      materials:
+        label: Materialien
+        type: textarea
+        buttons: false
+      instructions:
+        extends: fields/content-sections
+        label: Anleitung
+
+  sidebar:
+    width: 1/4
+    fields:
+      cover:
+        label: Bild
+        type: files
+        multiple: false
+        query: page.images
+        uploads: adventure-image
+      duration:
+        label: Dauer
+        type: select
+        options:
+          short: Bis 30 Minuten
+          medium: 31–60 Minuten
+          long: Über 1 bis 3 Stunden
+          extended: Über 3 Stunden
+      budget:
+        label: Budget
+        type: select
+        options:
+          free: Kostenlos
+          low: Niedrig
+          medium: Mittel
+          high: Hoch
+      preparation_time:
+        label: Vorbereitungszeit
+        type: select
+        options:
+          none: Keine
+          short: Bis 15 Minuten
+          medium: 16–30 Minuten
+          long: Über 30 Minuten

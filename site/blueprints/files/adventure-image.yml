@@ -1,0 +1,8 @@
+title: Abenteuerbild
+accept:
+  type: image
+
+fields:
+  alt:
+    label: Alternativtext
+    type: text
