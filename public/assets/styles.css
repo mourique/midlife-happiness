@@ -4,7 +4,8 @@
 
 body {
 	--gap: clamp(1rem, 2.5vw, 2rem);
-	margin: 0;
+	max-width: 960px;
+	margin: 0 auto;
 	min-height: 100svh;
 	display: flex;
 	flex-direction: column;
@@ -27,9 +28,19 @@ body > header,
 	font-size: 0.875rem;
 }
 
+body > header,
+nav {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+body > header {
+	align-items: center;
+	gap: 3px;
+}
+
 .title-bar {
-	display: block;
-	padding: 0.2rem 0.5rem;
+	padding: 0.25rem 0.5rem;
 	font-weight: 700;
 	text-decoration: none;
 	background: #000;
@@ -39,12 +50,6 @@ body > header,
 .title-bar:focus-visible {
 	outline: 1px dashed #fff;
 	outline-offset: -3px;
-}
-
-nav {
-	display: flex;
-	flex-wrap: wrap;
-	padding-top: 3px;
 }
 
 nav a {
@@ -74,11 +79,6 @@ main {
 	flex: 1;
 	border-width: 2px 1px 1px 2px;
 	padding: var(--gap);
-}
-
-.document {
-	max-width: 72rem;
-	margin-inline: auto;
 }
 
 .document > * + * {
