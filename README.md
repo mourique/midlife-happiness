@@ -25,6 +25,23 @@ Listed reports appear on the overview, on the selected adventure and on other
 reports for that adventure. Each report links back to its adventure. No manual
 links are needed on the adventure page.
 
+## Authors
+
+Create a top-level **Autorenübersicht** in the Kirby Panel. Set it to **Listed**
+to show it in the menu. Add an **Autor** page for each author. Use the author's
+public name as the page title. Optionally add a profile photo (**Profilbild**),
+short bio (**Kurzbiografie**) and website URL (**Website**).
+
+Only listed author pages appear in the directory. Unlisted pages are still
+accessible by URL. Keep a profile in draft until it is ready to publish.
+Profiles do not require Kirby user accounts.
+
+Select an optional **Autor** on a report to show a linked card with the author's
+name and profile photo. The adventure overview counts all listed reports and
+shows images for up to four different listed authors in each badge. Upload an
+**Autogramm** on the author page to use it instead of the profile photo in
+badges. Authors without either image still get a name card on their reports.
+
 ## Events
 
 Create a top-level **Events** page with the slug `events` and set it to **Listed**.

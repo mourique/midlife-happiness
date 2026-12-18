@@ -20,6 +20,12 @@ columns:
             subpages: false
             multiple: false
             required: true
+          author:
+            label: Autor
+            type: pages
+            query: site.children.template("authors").children.listed.template("author")
+            subpages: false
+            multiple: false
       files:
         type: files
         label: Dateien
