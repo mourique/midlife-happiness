@@ -57,8 +57,8 @@ snippet('layout', slots: true);
 						<?php snippet('adventure-cover', ['adventure' => $adventure]) ?>
 						<h2>
 							<a href="<?= $adventure->url() ?>"><?= $adventure->title()->esc() ?></a>
-							<?php if ($count = $reportsByAdventure->get($adventure->id())?->count()): ?>
-								<span class="report-count"><?= $count ?> <?= $count === 1 ? 'Bericht' : 'Berichte' ?></span>
+							<?php if ($reports = $reportsByAdventure->get($adventure->id())): ?>
+								<?php snippet('report-count', ['reports' => $reports]) ?>
 							<?php endif ?>
 						</h2>
 						<?php snippet('adventure-description', ['adventure' => $adventure]) ?>

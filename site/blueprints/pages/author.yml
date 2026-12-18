@@ -1,0 +1,23 @@
+title: Autor
+
+fields:
+  photo:
+    label: Profilbild
+    type: files
+    multiple: false
+    query: page.images
+    uploads: author-photo
+  autograph:
+    label: Autogramm
+    type: files
+    multiple: false
+    query: page.images
+    uploads: author-photo
+    help: Erscheint in der Abenteuerübersicht. Ohne Autogramm wird das Profilbild verwendet.
+  bio:
+    label: Kurzbiografie
+    type: textarea
+    buttons: false
+  website:
+    label: Website
+    type: url

@@ -1,0 +1,13 @@
+title: Autorenübersicht
+
+sections:
+  intro:
+    type: fields
+    fields:
+      content_sections:
+        extends: fields/content-sections
+
+  authors:
+    type: pages
+    label: Autoren
+    templates: author
