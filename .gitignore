@@ -2,6 +2,11 @@
 /.DS_Store
 /vendor/
 
+# Local Kirby MCP runtime and checkout-specific Codex paths
+/site/commands/mcp/
+/site/plugins/kirby-mcp/
+/.codex/config.toml
+
 /public/media/*
 !/public/media/.gitkeep
 

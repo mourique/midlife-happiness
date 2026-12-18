@@ -1,0 +1,6 @@
+{
+  "worktree": {
+    "setup": "$HOME/.agents/bin/paseo-kirby-worktree setup",
+    "teardown": "$HOME/.agents/bin/paseo-kirby-worktree teardown"
+  }
+}

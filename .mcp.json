@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kirby-project": {
+      "command": "vendor/bin/kirby-mcp",
+      "args": ["--project=."],
+      "cwd": ".",
+      "lifecycle": "lazy"
+    }
+  }
+}
